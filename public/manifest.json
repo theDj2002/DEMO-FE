@@ -1,0 +1,9 @@
+{
+  "short_name": "RideEasy",
+  "name": "RideEasy Bike Rental",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#080c14",
+  "background_color": "#080c14"
+}
